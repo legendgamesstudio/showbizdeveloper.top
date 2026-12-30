@@ -26,3 +26,4 @@ a:focus-visible{outline:3px solid var(--lamp);outline-offset:4px}.studio a:focus
 @media(max-width:800px){.act,.contact{grid-template-columns:1fr}.act:nth-of-type(even) .pic{order:0}}
 @media(max-width:420px){.logo{font-size:1rem}nav{font-size:.95rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pic img{transition:none}}
+@media(max-width:560px){.bar{flex-wrap:wrap;gap:4px 16px}nav{gap:18px}}
